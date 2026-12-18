@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Reglamento Electoral · AMAP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<style>
+  .rg { display: grid; grid-template-columns: 260px 1fr; gap: 56px; max-width: 1100px; margin: 0 auto; padding: 56px 24px 0; }
+  .rg aside { position: sticky; top: 96px; align-self: start; }
+  .rg aside summary { list-style: none; cursor: pointer; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 12px; }
+  .rg aside ul { list-style: none; border-left: 1px solid var(--line); }
+  .rg aside a { display: block; padding: 6px 0 6px 14px; font-size: 14px; color: var(--muted); margin-left: -1px; border-left: 2px solid transparent; }
+  .rg aside a:hover, .rg aside a.on { color: var(--ink); border-left-color: var(--accent); }
+  .rg article { max-width: 720px; font-size: 16.5px; line-height: 1.7; color: var(--text); }
+  .rg h1 { font-size: 44px; letter-spacing: -0.04em; color: var(--ink); line-height: 1.05; }
+  .rg .meta { margin-top: 10px; color: var(--muted); }
+  .rg h2 { margin: 48px 0 14px; font-size: 24px; letter-spacing: -0.02em; color: var(--ink); padding-top: 18px; border-top: 1px solid var(--line); }
+  .rg h3 { margin: 26px 0 8px; font-size: 17px; color: var(--ink); }
+  .rg p { margin: 12px 0; }
+  .rg p.art strong { color: var(--ink); }
+  .rg p.caps { font-weight: 700; color: var(--ink); letter-spacing: .02em; }
+  .rg p.sign { font-style: italic; color: var(--muted); }
+  .rg ul { margin: 8px 0 12px 22px; }
+  .rg li { margin: 4px 0; }
+  .table { overflow-x: auto; margin: 16px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--soft); font-weight: 600; color: var(--ink); }
+  td:first-child { font-weight: 600; white-space: nowrap; }
+  .back { font-size: 14px; font-weight: 600; color: var(--muted); }
+  .rg aside summary::-webkit-details-marker { display: none; }
+  @media (min-width: 901px) { .rg aside summary { pointer-events: none; } }
+  @media (max-width: 900px) {
+    .rg { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 24px; }
+    .rg aside { position: static; border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+    .rg aside summary { margin: 0; display: flex; justify-content: space-between; }
+    .rg aside summary::after { content: "+"; font-size: 18px; line-height: 1; }
+    .rg aside details[open] summary::after { content: "–"; }
+    .rg aside details[open] summary { margin-bottom: 10px; }
+    .rg h1 { font-size: 34px; }
+    .rg article { font-size: 16px; }
+    td:first-child { white-space: normal; }
+  }
+  @media print {
+    header, aside, footer, .no-print { display: none !important; }
+    .rg { display: block; padding: 0; } .rg article { max-width: none; font-size: 11pt; }
+    .rg h2 { break-after: avoid; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <nav class="nav">
+    <a class="logo" href="index.html"><img src="assets/logo-amap.webp" alt="AMAP, Asociación de Marketing de Panamá" width="168" height="39" /><small>Elecciones 2027</small></a>
+    <div class="right">
+      <button class="btn btn-ghost hide-sm" onclick="window.print()">Imprimir / PDF</button>
+      <a class="btn btn-accent nav-cta" href="index.html#proceso"><span class="hide-sm">Volver al resumen</span><span class="show-sm">Volver</span></a>
+    </div>
+  </nav>
+</header>
+
+<div class="rg">
+  <aside>
+    <details class="toc" open>
+    <summary>Contenido</summary>
+    <ul>
+<li><a href="#considerandos">Considerandos</a></li>
+<li><a href="#capitulo-i-disposiciones-generales">Capítulo I. Disposiciones generales</a></li>
+<li><a href="#capitulo-ii-organo-electoral">Capítulo II. Órgano electoral</a></li>
+<li><a href="#capitulo-iii-padron-electoral-derecho-a-">Capítulo III. Padrón electoral, derecho a voto y poderes</a></li>
+<li><a href="#capitulo-iv-candidaturas-y-nominas">Capítulo IV. Candidaturas y nóminas</a></li>
+<li><a href="#capitulo-v-inscripcion-validacion-y-publ">Capítulo V. Inscripción, validación y publicación de nóminas</a></li>
+<li><a href="#capitulo-vi-votacion">Capítulo VI. Votación</a></li>
+<li><a href="#capitulo-vii-escrutinio-y-resultados">Capítulo VII. Escrutinio y resultados</a></li>
+<li><a href="#capitulo-viii-impugnaciones">Capítulo VIII. Impugnaciones</a></li>
+<li><a href="#capitulo-ix-proclamacion-toma-de-posesio">Capítulo IX. Proclamación, toma de posesión y traspaso</a></li>
+<li><a href="#disposiciones-transitorias-y-finales">Disposiciones transitorias y finales</a></li>
+<li><a href="#anexo-plazos-del-proceso-electoral-y-for">Anexo. Plazos y formularios</a></li>
+    </ul>
+    </details>
+  </aside>
+  <article>
+    <a class="back no-print" href="index.html">← Elecciones 2027</a>
+    <h1 style="margin-top:14px">Reglamento Electoral</h1>
+    <p class="meta">Asociación de Marketing de Panamá · Elección de la Junta Directiva</p>
+<h2 id="considerandos">Considerandos</h2>
+<p>La Junta Directiva de la Asociación de Marketing de Panamá, en uso de sus facultades estatutarias, y</p>
+<p class="caps">CONSIDERANDO:</p>
+<ul>
+<li>Que el Artículo 13 del Estatuto establece que los directores serán elegidos por la Asamblea General mediante sufragio directo y secreto, sin desarrollar el procedimiento.</li>
+<li>Que el mismo Artículo 13 dispone tanto la presentación de listas cerradas y completas como la votación individual por candidato, por lo que se requiere armonizar ambas disposiciones.</li>
+<li>Que el Artículo 14, literal m, faculta a la Junta Directiva para resolver las dudas que suscite la interpretación de los estatutos, y el literal o le otorga las facultades no reservadas a la Asamblea General.</li>
+<li>Que el Artículo 24, literales n y o, encarga al Director Ejecutivo recibir, validar y publicitar las listas de candidatos, y proponer a la Junta la resolución de conflictos electorales.</li>
+</ul>
+<p class="caps">RESUELVE aprobar el siguiente Reglamento Electoral.</p>
+<h2 id="capitulo-i-disposiciones-generales">Capítulo I. Disposiciones generales</h2>
+<p class="art" id="art-1"><strong>Artículo 1. Objeto.</strong> Este reglamento regula el proceso de elección de la Junta Directiva de la Asociación, conforme a los Artículos 10, 11 y 13 del Estatuto.</p>
+<p class="art" id="art-2"><strong>Artículo 2. Jerarquía.</strong> El Estatuto prevalece sobre este reglamento. Ninguna disposición de este reglamento podrá interpretarse en contra del Estatuto. En lo no previsto, se aplicará el Artículo 39.</p>
+<p class="art" id="art-3"><strong>Artículo 3. Definiciones.</strong> Para efectos de este reglamento:</p>
+<ul>
+<li><strong>Miembro hábil:</strong> miembro activo, paz y salvo con la Asociación a la fecha de corte, con derecho a voz y voto según el Artículo 10 del Estatuto.</li>
+<li><strong>Nómina:</strong> lista cerrada y completa de candidatos a los nueve cargos de la Junta Directiva (Art. 13 del Estatuto).</li>
+<li><strong>Padrón electoral:</strong> listado de miembros hábiles para votar en la Asamblea.</li>
+<li><strong>Fecha de corte:</strong> cuarenta y ocho (48) horas antes de la hora fijada en la convocatoria para el inicio de la Asamblea; es el momento límite para recibir pagos, estar paz y salvo y figurar en el padrón (Art. 8 de este reglamento).</li>
+<li><strong>Días hábiles:</strong> de lunes a viernes, excluyendo feriados nacionales. Los demás plazos se cuentan en días calendario.</li>
+<li><strong>Buzón electoral:</strong> correo electrónico oficial de la Asociación para el proceso electoral, elecciones@marketingpanama.org, al que solo acceden quien ejerza las funciones del Director Ejecutivo (Art. 4) y el Comité Electoral. Es el canal único para enviar nóminas, respaldos, poderes, solicitudes de corrección del padrón, sustituciones y renuncias de candidatos, e impugnaciones.</li>
+<li><strong>Aspirante:</strong> miembro que se registra de forma individual para un cargo, antes de la inscripción de nóminas (Art. 13-A).</li>
+</ul>
+<h2 id="capitulo-ii-organo-electoral">Capítulo II. Órgano electoral</h2>
+<p class="art" id="art-4"><strong>Artículo 4. Director Ejecutivo.</strong> El Director Ejecutivo recibe, valida y publica las nóminas, y propone a la Junta Directiva la resolución de conflictos electorales (Art. 13 y 24, literales n y o, del Estatuto). A falta de Director Ejecutivo, estas funciones y las demás que este reglamento le asigna las ejerce el Secretario de la Junta Directiva (Art. 20.2 del Estatuto). Si el Secretario es candidato, las ejerce el Comité Electoral. Cuando la Junta Directiva nombre un Director Ejecutivo (Art. 14, literal i, y 24 del Estatuto), este asume de inmediato todas las funciones que este reglamento le asigna, sin necesidad de modificarlo, y actúa como secretario de la Asamblea (Art. 10 del Estatuto).</p>
+<p class="art" id="art-5"><strong>Artículo 5. Comité Electoral.</strong> En cada proceso electoral, la Junta Directiva designa un Comité Electoral de cinco miembros hábiles, al aprobar el calendario electoral (Art. 41): dos integrantes de la Comisión de Ética y Transparencia (Art. 15 del Estatuto), como máximo un director de la Junta Directiva en funciones, y los demás entre los miembros que cumplan los requisitos de este artículo. Sus integrantes deben estar paz y salvo con la Asociación al momento de su designación y mantenerse así durante todo el proceso electoral; quien deje de estarlo es reemplazado por la Junta Directiva. No podrán ser candidatos ni firmar respaldos de candidaturas. El Comité:</p>
+<ul>
+<li>Apoya al Director Ejecutivo en la revisión de nóminas y respaldos.</li>
+<li>Verifica el padrón electoral y los poderes.</li>
+<li>Conduce la votación y el escrutinio en la Asamblea.</li>
+<li>Instruye los reclamos e impugnaciones y propone su resolución a la Junta Directiva.</li>
+</ul>
+<p>El Comité sesiona con al menos tres de sus integrantes y decide por mayoría de los presentes.</p>
+<p class="art" id="art-6"><strong>Artículo 6. Neutralidad.</strong> Los directores que sean candidatos se abstendrán de participar en las decisiones de la Junta Directiva sobre el proceso electoral. Los canales oficiales de la Asociación darán igual espacio y trato a todas las nóminas habilitadas.</p>
+<h2 id="capitulo-iii-padron-electoral-derecho-a-">Capítulo III. Padrón electoral, derecho a voto y poderes</h2>
+<p class="art" id="art-7"><strong>Artículo 7. Derecho a voto.</strong> Tienen voz y voto los miembros activos paz y salvo, incluidos los miembros estudiantes (Art. 10 del Estatuto). Los miembros honorarios, benefactores y patrocinadores tienen voz, pero no voto. Las empresas corporativas, institucionales o proveedoras no votan como tales; sus colaboradores votan solo si están afiliados como miembros individuales. En esto prevalece el Art. 10 sobre el Art. 31, literal b, del Estatuto.</p>
+<p class="art" id="art-8"><strong>Artículo 8. Paz y salvo y padrón.</strong> Para votar, el miembro debe estar paz y salvo a la fecha de corte, cuarenta y ocho (48) horas antes de la hora fijada para el inicio de la Asamblea (Art. 10 del Estatuto). Para ello:</p>
+<ul>
+<li>El padrón se elabora con el Libro de Registro de Miembros que lleva el Secretario (Art. 29 del Estatuto). El Director Ejecutivo publica un padrón preliminar con la apertura del proceso electoral y lo actualiza hasta el día de la Asamblea.</li>
+<li>El miembro con cuotas pendientes puede ponerse al día hasta la fecha de corte, por los medios de pago que habilite la Asociación. Después de esa hora no se reciben pagos para efectos de la Asamblea. El Tesorero, responsable de los registros contables (Art. 33 del Estatuto), o quien él designe, confirma los pagos recibidos.</li>
+<li>Al vencer la fecha de corte, el Comité Electoral cierra el padrón definitivo con los miembros paz y salvo y lo publica antes de la Asamblea. El día de la Asamblea solo pueden registrarse y votar quienes figuren en él.</li>
+</ul>
+<p>Cualquier miembro puede pedir la corrección de un error del padrón, por el buzón electoral o, el día de la Asamblea, ante el Comité Electoral, hasta el inicio de la votación. La corrección solo procede si el pago se hizo antes de la fecha de corte. Quien no esté paz y salvo no puede participar en la Asamblea (Art. 10 del Estatuto). Los candidatos deben estar paz y salvo desde su inscripción y hasta la Asamblea (Art. 11); los firmantes de respaldos, a la fecha de inscripción de la nómina (Art. 14).</p>
+<p class="art" id="art-9"><strong>Artículo 9. Poderes.</strong> Un miembro hábil puede delegar su voto en otro miembro hábil que asista a la Asamblea (Art. 10 del Estatuto). El poder:</p>
+<ul>
+<li>Debe constar por escrito, en el formato del Anexo, y ser expreso para esa Asamblea.</li>
+<li>Se envía al buzón electoral desde el correo registrado del poderdante, o se entrega al Comité Electoral antes del inicio de la Asamblea con copia del documento de identidad del poderdante.</li>
+<li>Puede revocarse si el poderdante asiste personalmente.</li>
+</ul>
+<p>El poderdante y el apoderado deben estar paz y salvo a la fecha de corte (Art. 8).</p>
+<h2 id="capitulo-iv-candidaturas-y-nominas">Capítulo IV. Candidaturas y nóminas</h2>
+<p class="art" id="art-10"><strong>Artículo 10. Cargos.</strong> Se eligen nueve cargos por un período de un año: Presidente, dos Vicepresidentes, Tesorero, Subtesorero, Secretario y tres Vocales (Art. 13 del Estatuto).</p>
+<p class="art" id="art-11"><strong>Artículo 11. Requisitos de los candidatos.</strong> Para ser candidato se requiere (Art. 13 del Estatuto):</p>
+<ul>
+<li>Ser miembro hábil, paz y salvo al registrarse como aspirante o al inscribir la nómina, y mantenerse paz y salvo hasta la Asamblea (Art. 13 del Estatuto). El candidato que deje de estarlo queda impedido y se aplica el Artículo 18.</li>
+<li>Tener al menos un año de antigüedad en la Asociación, computada según el Artículo 12.</li>
+<li>Estar en pleno uso de sus derechos civiles y no estar incurso en incompatibilidades legales.</li>
+<li>No tener la condición de miembro estudiante.</li>
+</ul>
+<p class="art" id="art-12"><strong>Artículo 12. Cómputo de la antigüedad.</strong> La antigüedad se cuenta desde la fecha de afiliación registrada por la Asociación: la aprobación de la solicitud y el pago de la primera cuota anual (Art. 28 del Estatuto). Para los miembros afiliados antes del 1 de noviembre de 2025, fecha de inicio de la Asociación (Art. 38), se cuenta desde esa fecha. La antigüedad se mide a la fecha de celebración de la Asamblea: es elegible quien a esa fecha cumpla al menos un año. El requisito de antigüedad aplica solo a los candidatos; no se exige para votar, firmar respaldos, otorgar o recibir poderes ni integrar el Comité Electoral.</p>
+<p class="art" id="art-13"><strong>Artículo 13. Nóminas.</strong> Las candidaturas se presentan en nóminas cerradas y completas (Art. 13 del Estatuto):</p>
+<ul>
+<li>Cada nómina postula un candidato a cada uno de los nueve cargos y lleva un nombre que la identifique.</li>
+<li>Cada nómina designa un vocero ante el Director Ejecutivo y el Comité Electoral.</li>
+<li>Un candidato solo puede figurar en una nómina y para un cargo.</li>
+<li>Cada candidato firma su aceptación de la candidatura.</li>
+</ul>
+<p>La Asociación recomienda que cada nómina incluya como máximo dos candidatos que trabajen en la misma empresa o grupo empresarial, para favorecer la diversidad del gremio. Esta recomendación no limita la elegibilidad, porque la membresía es personal (Art. 28.2 del Estatuto). La Asociación recomienda que las nóminas tengan una participación equilibrada de hombres y mujeres (Art. 31, literal f, del Estatuto).</p>
+<p class="art" id="art-13-a"><strong>Artículo 13-A. Registro de aspirantes.</strong> Cualquier miembro que cumpla los requisitos del Artículo 11 puede postularse de forma individual a un cargo específico, desde la apertura del proceso electoral y hasta veinticinco (25) días calendario antes de la Asamblea. Para ello envía al buzón electoral su aceptación de candidatura y un resumen profesional. Al día hábil siguiente al cierre del registro, la Asociación publica la bolsa de aspirantes por sus canales oficiales.</p>
+<p>El registro de aspirantes es una etapa previa de organización y no sustituye la inscripción por nóminas que exige el Artículo 13 del Estatuto. Un aspirante solo figura en la papeleta si forma parte de una nómina inscrita y habilitada.</p>
+<p class="art" id="art-13-b"><strong>Artículo 13-B. Nóminas formadas desde la bolsa.</strong> Las nóminas pueden incluir aspirantes de la bolsa, otros miembros elegibles o ambos. Los aspirantes que no formen parte de otra nómina pueden agruparse entre ellos en una nómina de independientes, sin necesidad de un programa común; en la papeleta, cada uno compite por su cargo de forma individual (Art. 22). La Asociación puede facilitar un encuentro entre aspirantes, pero no conforma ni promueve nóminas (Art. 6).</p>
+<p class="art" id="art-14"><strong>Artículo 14. Respaldo de candidaturas.</strong> Cada candidato debe contar con el respaldo escrito de miembros activos y paz y salvo a la fecha de inscripción (Art. 13 del Estatuto):</p>
+<ul>
+<li>Al menos veinte (20) miembros para el cargo de Presidente.</li>
+<li>Al menos diez (10) miembros para cada uno de los demás cargos.</li>
+<li>Un miembro puede respaldar a más de un candidato, incluso a candidatos de distintas nóminas para el mismo cargo.</li>
+<li>El respaldo no compromete el voto del firmante, que sigue siendo secreto.</li>
+<li>El respaldo del propio candidato no cuenta para su candidatura.</li>
+<li>El respaldo se hace por correo electrónico, enviado desde el correo registrado del miembro al vocero de la nómina, con el nombre del candidato y el cargo. Un mismo correo puede respaldar a varios candidatos o a la nómina completa. El vocero reenvía al buzón electoral los correos recibidos, sin alterarlos, con la inscripción de la nómina (Art. 15). Como alternativa, el respaldo puede constar en la hoja firmada del Anexo (F-3).</li>
+</ul>
+<h2 id="capitulo-v-inscripcion-validacion-y-publ">Capítulo V. Inscripción, validación y publicación de nóminas</h2>
+<p class="art" id="art-15"><strong>Artículo 15. Inscripción.</strong> Las nóminas se envían por correo electrónico al buzón electoral oficial de la Asociación (Art. 9 del Estatuto), dirigidas al Director Ejecutivo o a quien ejerza sus funciones (Art. 4), al menos veinte (20) días calendario antes de la Asamblea, hasta las 5:00 p.m. del último día (Art. 13 del Estatuto). Los documentos se envían en PDF. La entrega incluye:</p>
+<ul>
+<li>El formulario de inscripción de nómina.</li>
+<li>La aceptación firmada de cada candidato.</li>
+<li><strong>Los respaldos de cada candidato:</strong> los correos de los firmantes reenviados por el vocero, o las hojas firmadas (Art. 14).</li>
+<li>Un resumen profesional de cada candidato, de máximo media página, para su difusión.</li>
+</ul>
+<p>Quien recibe responde con una constancia que indica la fecha y hora de entrada del correo; cuenta la hora de recepción en el buzón. La Asociación publica la dirección del buzón con la apertura del proceso electoral.</p>
+<p class="art" id="art-16"><strong>Artículo 16. Validación y subsanación.</strong> El Director Ejecutivo, con apoyo del Comité Electoral, valida las nóminas contra el padrón en un plazo de tres (3) días hábiles desde el cierre de inscripción (Art. 24, literal n, del Estatuto). Si encuentra defectos, los notifica al vocero de la nómina, que tiene dos (2) días hábiles para subsanarlos completando respaldos o sustituyendo a un candidato que no cumpla los requisitos. Una nómina que no subsane queda inhabilitada. No se admite una nómina presentada con menos de nueve candidatos al cierre de inscripción, porque el Estatuto exige listas completas (Art. 13); la subsanación no permite agregar candidatos que falten.</p>
+<p class="art" id="art-17"><strong>Artículo 17. Publicación.</strong> El Director Ejecutivo publica las nóminas habilitadas, con el resumen de cada candidato, por los canales oficiales de la Asociación, al día hábil siguiente del vencimiento del plazo de subsanación (Art. 9, 13 y 24, literal n, del Estatuto).</p>
+<p class="art" id="art-18"><strong>Artículo 18. Renuncia o sustitución de candidatos.</strong> Si un candidato renuncia o queda impedido después de la inscripción, su nómina puede proponer por el buzón electoral un sustituto que cumpla los requisitos, con sus respaldos, hasta tres (3) días hábiles antes de la Asamblea. Pasado ese plazo, el cargo se vota con los candidatos que queden.</p>
+<p class="art" id="art-19"><strong>Artículo 19. Campaña.</strong> Las nóminas pueden difundir sus propuestas a los miembros, en apego al Código de Ética de la Asociación (Art. 32, literal c, del Estatuto). No pueden usar el nombre, logotipo ni canales oficiales de la Asociación para promover una nómina, salvo en los espacios iguales que la Asociación ofrezca a todas (Art. 6 de este reglamento). La Asociación no entrega a las nóminas los datos de contacto de los miembros; difunde las propuestas de todas las nóminas habilitadas por igual, por sus canales oficiales.</p>
+<h2 id="capitulo-vi-votacion">Capítulo VI. Votación</h2>
+<p class="art" id="art-20"><strong>Artículo 20. Momento de la votación y quórum.</strong> La elección es un punto del orden del día de la Asamblea General Ordinaria (Art. 11, literal a, del Estatuto). La convocatoria, enviada por correo electrónico a los miembros (Art. 9 del Estatuto), indicará que, si no se alcanza el quórum de dos tercios en primera convocatoria, la Asamblea se celebrará en segunda convocatoria treinta (30) minutos después, en el mismo lugar, con cualquier número de asistentes (Art. 9 y 10 del Estatuto). La votación se realiza después de verificar el quórum y los poderes. Antes de votar, cada nómina habilitada dispone del mismo tiempo, fijado en el calendario electoral, para presentar sus propuestas a la Asamblea.</p>
+<p class="art" id="art-21"><strong>Artículo 21. Forma del voto.</strong> El voto es directo, secreto y presencial (Art. 13 del Estatuto). Los miembros representados votan por medio de su apoderado presente (Art. 10 del Estatuto). No se admite el voto a distancia.</p>
+<p class="art" id="art-22"><strong>Artículo 22. Papeleta.</strong> El Comité Electoral entrega a cada votante una papeleta por su voto propio y una por cada poder validado. La papeleta:</p>
+<ul>
+<li>Lista los nueve cargos y, en cada cargo, a los candidatos con el nombre de su nómina.</li>
+<li>Permite marcar un candidato por cargo, de cualquier nómina, para cumplir con la votación individual por candidato que dispone el Artículo 13 del Estatuto.</li>
+<li>Incluye una casilla para votar por la nómina completa. Esa marca equivale a votar por todos sus candidatos.</li>
+</ul>
+<p>Si la papeleta tiene la casilla de nómina completa y también marcas individuales, valen las marcas individuales en los cargos donde las haya.</p>
+<p class="art" id="art-23"><strong>Artículo 23. Votos en blanco y nulos.</strong> En cada cargo:</p>
+<ul>
+<li>Es voto en blanco el cargo sin marca.</li>
+<li>Es voto nulo el cargo con más de una marca, o con marcas que no permitan conocer la voluntad del votante.</li>
+<li>La nulidad de un cargo no anula los demás cargos de la misma papeleta.</li>
+</ul>
+<p>Los votos en blanco y nulos no se cuentan como votos válidos.</p>
+<h2 id="capitulo-vii-escrutinio-y-resultados">Capítulo VII. Escrutinio y resultados</h2>
+<p class="art" id="art-24"><strong>Artículo 24. Escrutinio.</strong> El Comité Electoral cuenta los votos en la misma Asamblea, en público, inmediatamente después de cerrar la votación. Cada nómina puede designar un testigo. El Comité verifica que el número de papeletas coincida con el de votantes y poderes registrados.</p>
+<p class="art" id="art-25"><strong>Artículo 25. Elección por cargo.</strong> En cada cargo resulta electo el candidato con el mayor número de votos válidos, por mayoría simple (Art. 10 y 13 del Estatuto).</p>
+<p class="art" id="art-26"><strong>Artículo 26. Empate.</strong> Si dos o más candidatos empatan en el primer lugar de un cargo, se realiza de inmediato una nueva votación de ese cargo solo entre los empatados (Art. 10 del Estatuto). Si el empate persiste, la votación se repite una vez más. Si después de esa segunda ronda sigue el empate, el cargo queda vacante y se elige según el Artículo 28.</p>
+<p class="art" id="art-27"><strong>Artículo 27. Nómina única.</strong> Si solo se habilita una nómina, la votación se realiza igualmente, porque el Estatuto exige sufragio directo y secreto (Art. 13). En ese caso la papeleta ofrece, por cada candidato, las opciones &quot;a favor&quot; y &quot;en contra&quot;. El candidato resulta electo si obtiene más votos a favor que en contra. Si es rechazado, el cargo queda vacante y se cubre según el Artículo 28.</p>
+<p class="art" id="art-28"><strong>Artículo 28. Cargos vacantes.</strong> Un cargo queda vacante si nadie resulta electo, si persiste un empate (Art. 26), si se anula la elección de su titular o si este cesa durante el mandato (Art. 13 del Estatuto). La vacante se cubre así:</p>
+<ul>
+<li>La Presidencia, por el Vicepresidente que designe la Junta Directiva (Art. 19 del Estatuto).</li>
+<li>La Tesorería, por el Subtesorero (Art. 22-A del Estatuto); la Secretaría o la Subtesorería, por un Vocal (Art. 23-B del Estatuto).</li>
+<li>Cualquier otro cargo, o el que quede libre por los reemplazos anteriores, por elección de la Asamblea General (Art. 13 del Estatuto). El Presidente convoca la Asamblea para ese fin dentro de los treinta (30) días calendario siguientes, con al menos quince (15) días de anticipación (Art. 9 del Estatuto). Para un cargo vacante, los candidatos se postulan de forma individual, con los requisitos de los Artículos 11 y 14. Mientras tanto, la Junta Directiva sesiona con los directores en funciones.</li>
+</ul>
+<p>Quien cubre una vacante completa el mandato en curso.</p>
+<p class="art" id="art-29"><strong>Artículo 29. Acta de escrutinio.</strong> El Comité Electoral levanta un acta con los votantes, los poderes, los votos de cada candidato, los votos en blanco y nulos, y los electos. La firman los integrantes del Comité y los testigos presentes. El acta se integra al acta de la Asamblea (Art. 10 del Estatuto). Las papeletas se conservan hasta que venza el plazo de impugnación o se resuelvan las impugnaciones.</p>
+<h2 id="capitulo-viii-impugnaciones">Capítulo VIII. Impugnaciones</h2>
+<p class="art" id="art-30"><strong>Artículo 30. Quién puede impugnar.</strong> Cualquier miembro hábil o el vocero de una nómina puede impugnar por escrito, mediante el buzón electoral o, el día de la Asamblea, ante el Comité Electoral, con los hechos y pruebas en que se funda (Art. 31, literal e, del Estatuto).</p>
+<p class="art" id="art-31"><strong>Artículo 31. Plazos.</strong> Se puede impugnar:</p>
+<ul>
+<li>La habilitación o inhabilitación de una nómina, dentro de los dos (2) días hábiles siguientes a su publicación.</li>
+<li>El padrón, ante el Comité Electoral, hasta el inicio de la votación.</li>
+<li>La votación o el escrutinio, dentro de los cinco (5) días hábiles siguientes a la Asamblea.</li>
+</ul>
+<p class="art" id="art-32"><strong>Artículo 32. Trámite.</strong> El Comité Electoral, con el Director Ejecutivo, instruye la impugnación, escucha a los afectados y propone una resolución a la Junta Directiva (Art. 24, literal o, del Estatuto). La Junta Directiva resuelve dentro de los tres (3) días hábiles siguientes. Los directores con interés en la impugnación se abstienen (Art. 6 de este reglamento).</p>
+<p class="art" id="art-33"><strong>Artículo 33. Efectos.</strong> La impugnación no suspende la toma de posesión, salvo que la Junta Directiva lo decida de forma motivada. Si se anula la elección de un cargo, se cubre según el Artículo 28.</p>
+<h2 id="capitulo-ix-proclamacion-toma-de-posesio">Capítulo IX. Proclamación, toma de posesión y traspaso</h2>
+<p class="art" id="art-34"><strong>Artículo 34. Proclamación.</strong> Concluido el escrutinio, el Presidente de la Asamblea proclama a los electos en la misma sesión.</p>
+<p class="art" id="art-35"><strong>Artículo 35. Toma de posesión.</strong> La Junta Directiva electa toma posesión el día hábil siguiente al vencimiento del plazo para impugnar los resultados (Art. 31), con su juramentación. Hasta entonces, la Junta Directiva saliente sigue en funciones para la administración ordinaria. El mandato de un año se cuenta desde la toma de posesión (Art. 13 del Estatuto).</p>
+<p class="art" id="art-36"><strong>Artículo 36. Traspaso.</strong> Dentro de los treinta (30) días calendario siguientes a la toma de posesión, la Junta Directiva saliente entrega a la entrante, con acta de entrega:</p>
+<ul>
+<li>Los libros de actas y los registros contables (Art. 33 del Estatuto).</li>
+<li>La relación actualizada de miembros y el inventario de bienes (Art. 33 del Estatuto).</li>
+<li>El estado de cuentas bancarias, contratos y compromisos vigentes.</li>
+<li>Los accesos a cuentas digitales, dominios, redes sociales y plataformas de la Asociación.</li>
+</ul>
+<p class="art" id="art-37"><strong>Artículo 37. Registro y firmas.</strong> El Secretario de la Junta Directiva entrante gestiona la inscripción del acta de elección en el Registro Público cuando la ley lo exija (Art. 20.3 del Estatuto). La Junta Directiva entrante actualiza ante los bancos las firmas autorizadas para las órdenes de pago (Art. 14 del Estatuto).</p>
+<h2 id="disposiciones-transitorias-y-finales">Disposiciones transitorias y finales</h2>
+<p class="art" id="art-38"><strong>Artículo 38. Fecha de inicio de la Asociación.</strong> Para efectos del cómputo de la antigüedad (Art. 12), se reconoce el 1 de noviembre de 2025 como fecha de inicio de la Asociación.</p>
+<p class="art" id="art-39"><strong>Artículo 39. Casos no previstos.</strong> El Comité Electoral propone y la Junta Directiva resuelve los casos no previstos en este reglamento, con base en el Estatuto (Art. 14, literal m, del Estatuto).</p>
+<p class="art" id="art-40"><strong>Artículo 40. Vigencia y difusión.</strong> Este reglamento rige desde su aprobación por la Junta Directiva y se publica junto con la apertura del proceso electoral. La Junta Directiva lo incorporará al Reglamento Interno que someta a aprobación de la Asamblea General (Art. 11, literal i, y 14, literal n, del Estatuto).</p>
+<p class="art" id="art-41"><strong>Artículo 41. Calendario electoral.</strong> La Asamblea General Ordinaria en que se elige la Junta Directiva se celebra cada año dentro del primer trimestre, de enero a marzo, después del cierre del ejercicio (Art. 8 y 35 del Estatuto). Para cada elección, la Junta Directiva aprueba un calendario electoral con fechas concretas, calculado con los plazos de este reglamento y del Anexo, y lo publica con la apertura del proceso electoral.</p>
+<p class="sign">Aprobado por la Junta Directiva en sesión del [fecha], según consta en el acta [número].</p>
+<h2 id="anexo-plazos-del-proceso-electoral-y-for">Anexo. Plazos del proceso electoral y formularios</h2>
+<p>Los plazos se cuentan a partir del día de la Asamblea (A). La Junta Directiva los convierte en fechas concretas en el calendario de cada elección (Art. 41).</p>
+<div class="table"><table><thead><tr><th>Plazo</th><th>Hito</th><th>Base</th></tr></thead><tbody>
+<tr><td>Al menos 45 días antes de A</td><td>Junta aprueba el calendario y designa el Comité Electoral; apertura del proceso y padrón preliminar</td><td>Reg. art. 5, 8 y 41</td></tr>
+<tr><td>25 días calendario antes de A</td><td>Cierre del registro de aspirantes individuales</td><td>Reg. art. 13-A</td></tr>
+<tr><td>Cierre del registro + 1 día hábil</td><td>Publicación de la bolsa de aspirantes</td><td>Reg. art. 13-A</td></tr>
+<tr><td>20 días calendario antes de A</td><td>Cierre de inscripción de nóminas, 5:00 p.m.</td><td>Est. 13; Reg. art. 15</td></tr>
+<tr><td>Cierre + 3 días hábiles</td><td>Fin de la validación de nóminas</td><td>Reg. art. 16</td></tr>
+<tr><td>15 días calendario antes de A</td><td>Último día para enviar la convocatoria escrita</td><td>Est. 9</td></tr>
+<tr><td>Validación + 2 días hábiles</td><td>Fin del plazo de subsanación</td><td>Reg. art. 16</td></tr>
+<tr><td>Subsanación + 1 día hábil</td><td>Publicación de nóminas habilitadas</td><td>Reg. art. 17</td></tr>
+<tr><td>Publicación + 2 días hábiles</td><td>Último día para impugnar la habilitación de nóminas</td><td>Reg. art. 31</td></tr>
+<tr><td>Impugnación + 3 días hábiles</td><td>Junta resuelve las impugnaciones de nóminas</td><td>Reg. art. 32</td></tr>
+<tr><td>3 días hábiles antes de A</td><td>Último día para sustituir candidatos</td><td>Reg. art. 18</td></tr>
+<tr><td>48 horas antes del inicio de A</td><td>Fecha de corte: último momento para pagar y estar paz y salvo; cierre del padrón definitivo</td><td>Reg. art. 3 y 8</td></tr>
+<tr><td>Día A</td><td>Asamblea: votación, escrutinio y proclamación</td><td>Est. 10 y 13; Reg. art. 8 y 20 a 34</td></tr>
+<tr><td>A + 5 días hábiles</td><td>Último día para impugnar resultados</td><td>Reg. art. 31</td></tr>
+<tr><td>Día hábil siguiente</td><td>Toma de posesión de la Junta Directiva electa</td><td>Reg. art. 35</td></tr>
+</tbody></table></div>
+<h3>Formularios a preparar</h3>
+<ul>
+<li><strong>F-1 Inscripción de nómina:</strong> nombre de la nómina, vocero, candidato por cargo.</li>
+<li><strong>F-2 Aceptación de candidatura:</strong> declaración de cumplir los requisitos del Art. 11; sirve también para el registro de aspirantes (Art. 13-A).</li>
+<li><strong>F-3 Hoja de respaldo:</strong> candidato, cargo, nombre, número de identidad y firma de cada miembro; alternativa en papel al respaldo por correo (Art. 14).</li>
+<li><strong>F-4 Poder para la Asamblea:</strong> poderdante, apoderado, fecha de la Asamblea y firma.</li>
+<li>F-5 Papeleta modelo, para nóminas múltiples y para nómina única.</li>
+<li>F-6 Acta de escrutinio.</li>
+</ul>
+  </article>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>© 2027 Asociación de Marketing de Panamá · AMAP</span>
+    <span class="foot-links"><a href="https://marketingpanama.org/" target="_blank" rel="noopener">marketingpanama.org</a> · <a href="https://www.instagram.com/marketingpanamaorg/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.linkedin.com/company/marketingpanama" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.facebook.com/Marketingpanamaorg/" target="_blank" rel="noopener">Facebook</a></span>
+    <span>Consultas: <a href="mailto:elecciones@marketingpanama.org" style="text-decoration:underline">elecciones@marketingpanama.org</a></span>
+  </div>
+</footer>
+
+<script>
+  const toc = document.querySelector('.toc');
+  if (matchMedia('(max-width: 900px)').matches) toc.open = false;
+  document.querySelectorAll('.toc a').forEach(a => a.addEventListener('click', () => { if (matchMedia('(max-width: 900px)').matches) toc.open = false; }));
+  const links = [...document.querySelectorAll('aside a')];
+  const obs = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-20% 0px -70% 0px' });
+  document.querySelectorAll('article h2[id]').forEach(h => obs.observe(h));
+</script>
+<!-- Widget de contacto (estilo marketingpanama.org) -->
+<div class="cw" id="cw">
+  <div class="cw-card" id="cw-card" role="dialog" aria-label="Contacto" hidden>
+    <button class="cw-x" type="button" aria-label="Cerrar" data-cw-close>
+      <svg viewBox="0 0 14 14" width="14" height="14"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+    <h4>Whatsapp</h4>
+    <p>Disponible de 9 a.m. a 6 p.m., de lunes a viernes.</p>
+    <a class="cw-btn" href="https://wa.me/50769615745?text=Hola%2C%20tengo%20una%20consulta%20sobre%20las%20elecciones%20de%20AMAP" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg> +507 6961-5745</a>
+    <hr />
+    <h4>Contacto</h4>
+    <a class="cw-btn" href="mailto:elecciones@marketingpanama.org"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4 7v.3l8 5.2 8-5.2V7z"/></svg> Escríbenos</a>
+    <p class="cw-time"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 7v5l3 2"/><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg> Respuesta en menos de <b>24 horas</b></p>
+  </div>
+  <button class="cw-fab" id="cw-fab" type="button" aria-expanded="false" aria-controls="cw-card" aria-label="Abrir contacto">
+    <svg class="i-chat" viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm3 6a1.3 1.3 0 1 0 0 .1zm5 0a1.3 1.3 0 1 0 0 .1zm5 0a1.3 1.3 0 1 0 0 .1z"/></svg>
+    <svg class="i-x" viewBox="0 0 14 14" width="18" height="18" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+  </button>
+</div>
+<script>
+  (() => {
+    const fab = document.getElementById('cw-fab'), card = document.getElementById('cw-card'), root = document.getElementById('cw');
+    const set = open => { card.hidden = !open; root.classList.toggle('open', open); fab.setAttribute('aria-expanded', open); fab.setAttribute('aria-label', open ? 'Cerrar contacto' : 'Abrir contacto'); };
+    fab.addEventListener('click', () => set(card.hidden));
+    root.querySelector('[data-cw-close]').addEventListener('click', () => set(false));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
+    document.addEventListener('click', e => { if (!root.contains(e.target)) set(false); });
+  })();
+</script>
+</body>
+</html>
